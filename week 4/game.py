@@ -17,7 +17,6 @@ def number():
 
 
 def guess(random_num):
-
     while True:
         try:
             guess=pos_num("Guess: ")
